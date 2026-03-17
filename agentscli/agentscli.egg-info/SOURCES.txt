@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+agentscli/agentscli.egg-info/PKG-INFO
+agentscli/agentscli.egg-info/SOURCES.txt
+agentscli/agentscli.egg-info/dependency_links.txt
+agentscli/agentscli.egg-info/requires.txt
+agentscli/agentscli.egg-info/top_level.txt

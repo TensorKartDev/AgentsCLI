@@ -1,0 +1,31 @@
+# Node
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Python
+backend/__pycache__/
+backend/.env
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.venv/
+
+# System
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Misc
+*.pyc
+*.pyo
+*.pyd
+.venv
+
+# React
+frontend/.next/
+frontend/.cache/
