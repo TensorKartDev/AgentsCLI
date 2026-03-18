@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentscli"
+version = "0.1.0"
+description = "User-friendly CLI tools for AGX agent package creation."
+authors = [
+    { name = "Your Name", email = "your@email.com" }
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "typer",
+    "rich"
+]
+
+[tool.setuptools.packages.find]
+where = ["agentscli"]
